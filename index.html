@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КЕЙС 2025 • Магазин подарунків ручної роботи на Tilda • +47% конверсія</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+        
+        :root {
+            --warm-beige: #f5f0e9;
+            --soft-pink: #f8e1e9;
+            --accent-coral: #e07a9f;
+            --dark-coral: #c45a7f;
+            --text-dark: #4a2c3b;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--warm-beige);
+            color: var(--text-dark);
+        }
+        
+        .heading {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .accent-bg {
+            background: linear-gradient(135deg, var(--soft-pink) 0%, var(--warm-beige) 100%);
+        }
+        
+        .result-badge {
+            background: linear-gradient(to right, var(--accent-coral), var(--dark-coral));
+            color: white;
+        }
+        
+        .step-dot {
+            width: 14px;
+            height: 14px;
+            background: var(--accent-coral);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        
+        @media print {
+            body { background: white; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="min-h-screen py-12 px-6 md:px-12 lg:px-24">
+
+    <div class="max-w-5xl mx-auto bg-white shadow-xl rounded-3xl overflow-hidden print:shadow-none print:rounded-none">
+
+        <!-- Шапка -->
+        <header class="accent-bg px-10 py-16 text-center relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-64 h-64 bg-white/20 rounded-full -translate-x-1/3 -translate-y-1/3 blur-3xl"></div>
+            <div class="relative z-10">
+                <div class="inline-flex items-center gap-3 mb-6">
+                    <div class="w-14 h-14 bg-gradient-to-br from-[var(--accent-coral)] to-[var(--dark-coral)] rounded-2xl flex items-center justify-center text-white text-3xl shadow-lg">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h1 class="heading text-4xl md:text-5xl font-bold text-[var(--text-dark)]">Магазин подарунків ручної роботи</h1>
+                </div>
+                <p class="text-xl md:text-2xl text-[var(--text-dark)] opacity-90 mb-4">Tilda • 2025 рік</p>
+                <div class="result-badge inline-flex items-center gap-4 px-10 py-5 rounded-3xl text-3xl md:text-4xl font-bold shadow-2xl">
+                    <span>+47%</span>
+                    <span class="text-2xl opacity-90">конверсія</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Основні результати -->
+        <section class="px-8 md:px-16 py-12 border-b">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <h2 class="heading text-4xl font-bold mb-6">Досягнуті показники</h2>
+                    <ul class="space-y-6 text-lg">
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-arrow-up text-green-600 text-3xl mt-1"></i>
+                            <div>
+                                <div class="font-semibold text-2xl">Конверсія session → purchase</div>
+                                <div class="text-xl text-green-700">з 1,4% → 3,1%</div>
+                                <div class="text-sm text-neutral-600 mt-1">+47% відносне зростання</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-coins text-amber-600 text-3xl mt-1"></i>
+                            <div>
+                                <div class="font-semibold text-2xl">Додатковий прибуток</div>
+                                <div class="text-xl text-green-700">+68 000 грн / місяць</div>
+                                <div class="text-sm text-neutral-600 mt-1">за рахунок вищої конверсії та середнього чеку</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-mobile-screen text-purple-600 text-3xl mt-1"></i>
+                            <div>
+                                <div class="font-semibold text-2xl">Мобільна конверсія</div>
+                                <div class="text-xl">+58%</div>
+                                <div class="text-sm text-neutral-600 mt-1">(65% трафіку з мобільних)</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-[var(--soft-pink)]/30 p-8 rounded-2xl">
+                        <div class="text-sm uppercase tracking-wider text-[var(--accent-coral)] font-medium mb-3">До оптимізації</div>
+                        <div class="text-5xl font-bold text-neutral-400 line-through">1,4%</div>
+                        <div class="text-sm text-neutral-600 mt-2">конверсія в покупку</div>
+                    </div>
+                    <div class="bg-gradient-to-br from-[var(--accent-coral)] to-[var(--dark-coral)] p-8 rounded-2xl text-white">
+                        <div class="text-sm uppercase tracking-wider opacity-80 mb-3">Після оптимізації</div>
+                        <div class="text-6xl font-bold">3,1%</div>
+                        <div class="text-xl mt-2">конверсія в покупку</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Початкова ситуація -->
+        <section class="px-8 md:px-16 py-12 bg-neutral-50">
+            <h2 class="heading text-3xl font-bold mb-8 text-center">Що було на старті</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="text-5xl mb-4">📉</div>
+                    <h3 class="font-semibold text-xl mb-3">Низька конверсія</h3>
+                    <p class="text-neutral-600">Лише 1,4% сесій завершувалися покупкою. Більшість клієнтів кидали кошик на етапі оформлення.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="text-5xl mb-4">📱</div>
+                    <h3 class="font-semibold text-xl mb-3">Поганий mobile UX</h3>
+                    <p class="text-neutral-600">Мобільна версія на Tilda мала проблеми зі скролом, великими фото та кнопками «Додати в кошик».</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="text-5xl mb-4">🔍</div>
+                    <h3 class="font-semibold text-xl mb-3">Відсутність даних</h3>
+                    <p class="text-neutral-600">Clarity не налаштований коректно, воронки в GA4 не відображали реальний шлях клієнта.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Що зробили (етапи) -->
+        <section class="px-8 md:px-16 py-12">
+            <h2 class="heading text-3xl font-bold mb-10 text-center">Ключові зміни та оптимізації</h2>
+            <div class="space-y-10">
+                <div class="flex gap-6">
+                    <div class="step-dot mt-2"></div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2">Аналіз Clarity + GA4 (1 тиждень)</h3>
+                        <p class="text-neutral-600">Виявили 4 основні точки відвалу: сторінка товару (великі фото не вантажилися швидко), кошик (незручна кнопка), checkout (багато полів), мобільна версія (зум на кнопках).</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="step-dot mt-2"></div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2">Мобільний UX-тюнінг (Tilda блоки)</h3>
+                        <p class="text-neutral-600">Зменшили висоту hero, збільшили розмір кнопок «Купити», оптимізували фото (WebP + lazy), додали sticky-кнопку «В кошик» при скролі.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="step-dot mt-2"></div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2">Покращення сторінки товару</h3>
+                        <p class="text-neutral-600">Додали блок «Ідеї, з чим дарувати», швидке фото-збільшення, текст «Ручна робота • Унікальний подарунок» + таймер «Залишилося 3 шт» (FOMO).</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="step-dot mt-2"></div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2">Оптимізація checkout</h3>
+                        <p class="text-neutral-600">Скоротили поля з 8 до 4, додали One-Click для зареєстрованих, варіант «Подарункова упаковка + листівка» (+18% середній чек).</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="step-dot mt-2"></div>
+                    <div>
+                        <h3 class="font-semibold text-xl mb-2">A/B тести (VWO + Tilda)</h3>
+                        <p class="text-neutral-600">Переможці: нова кнопка «Додати в кошик» (+22%), блок відгуків на сторінці товару (+14%), попап «Знижка 10% на перший подарунок» (+9%).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Фінальні метрики -->
+        <section class="bg-neutral-900 text-white px-8 md:px-16 py-16 text-center">
+            <h2 class="heading text-4xl font-bold mb-10">Результати після 6 тижнів</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div>
+                    <div class="text-6xl font-bold text-[var(--accent-coral)]">3,1%</div>
+                    <div class="text-xl mt-3">Конверсія в покупку</div>
+                    <div class="text-sm opacity-70 mt-1">було 1,4%</div>
+                </div>
+                <div>
+                    <div class="text-6xl font-bold text-[var(--accent-coral)]">+68 000 грн</div>
+                    <div class="text-xl mt-3">Додатковий дохід/міс</div>
+                    <div class="text-sm opacity-70 mt-1">за стабільного трафіку</div>
+                </div>
+                <div>
+                    <div class="text-6xl font-bold text-[var(--accent-coral)]">+47%</div>
+                    <div class="text-xl mt-3">Загальне зростання</div>
+                    <div class="text-sm opacity-70 mt-1">конверсії</div>
+                </div>
+            </div>
+        </section>
+
+     
+
+</body>
+</html>
